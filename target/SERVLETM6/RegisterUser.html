@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" type="text/css" href="css/RegisterUser.css">
+<title>User Registration</title>
+</head>
+<body>
+	<div class="form-container">
+    <h2>User Registration</h2>
+    <form action="./registeruser" method="post">
+        <label for="username">Username:</label>
+        <input type="text" name="username" id="username" placeholder="Enter username" required>
+
+        <label for="role">User Role:</label>
+        <select name="role" id="role" required>
+            <option selected disabled>SELECT</option>
+            <option value="admin">Admin</option>
+            <option value="hr">HR</option>
+        </select>
+
+        <label for="password">Password:</label>
+        <input type="password" name="password" id="password" placeholder="Enter password" required>
+
+        <button type="submit">Register</button>
+    </form>
+</div>
+
+</body>
+</html>
