@@ -16,3 +16,5 @@ Thumbs.db
 
 # Tomcat server files (if present inside workspace)
 Servers/
+target/
+*.class
